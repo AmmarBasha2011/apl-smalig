@@ -3,7 +3,7 @@
  "package": "smalig",
  "version": "1.0.0",
  "title": "مكتبة smalig للغة APL",
- "description": "مكتبة smalig للغة APL. كلمات عربية للغة APL تلف حزمة smalig.",
+ "description": "قراءة قواعد شيفرة Smali لأندرويد بأسماء عربية: الملفات والتحليل.",
  "entry": "smalig_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
